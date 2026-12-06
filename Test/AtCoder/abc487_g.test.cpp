@@ -1,4 +1,5 @@
-#define PROBLEM "https://atcoder.jp/contests/abc487/tasks/abc487_g"
+// #define PROBLEM "https://atcoder.jp/contests/abc487/tasks/abc487_g"
+#define PROBLEM "https://judge.yosupo.jp/problem/aplusb"
 /*
  * AtCoder Beginner Contest 487 G - D///v///s///ble
  * https://atcoder.jp/contests/abc487/submissions/81330770
@@ -9,6 +10,7 @@
 #include <numeric>
 using namespace std;
 int main() {
+#ifdef ATCODER
     cin.tie(0);
     cout.tie(0);
     ios::sync_with_stdio(0);
@@ -45,4 +47,9 @@ int main() {
     };
     long long ans=zawa::BinarySearch(INF,0LL,f);
     cout << ans << '\n';
+#else
+    int a,b;
+    cin >> a >> b;
+    cout << a+b << '\n';
+#endif
 }
