@@ -124,8 +124,8 @@ data:
   timestamp: '2026-11-19 16:34:40+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - Test/AOJ/2587.test.cpp
   - Test/AtCoder/abc484_g.test.cpp
+  - Test/AOJ/2587.test.cpp
 documentation_of: Src/Sequence/PowersetConstruction.hpp
 layout: document
 title: "Powerset Construction (NFA\u3092DFA\u306B\u5909\u63DB\u3059\u308B)"

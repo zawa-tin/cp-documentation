@@ -869,6 +869,9 @@ data:
       path: Src/Sequence/FindLinearRecurrence.hpp
       title: "\u7DDA\u5F62\u6F38\u5316\u5F0F\u3092\u767A\u898B\u3059\u308B(Berlekamp-Massey)"
     - icon: ':heavy_check_mark:'
+      path: Src/Sequence/InclusionExclusionTransform.hpp
+      title: "\u5305\u9664\u5909\u63DB"
+    - icon: ':heavy_check_mark:'
       path: Src/Sequence/InversionNumber.hpp
       title: Src/Sequence/InversionNumber.hpp
     - icon: ':heavy_check_mark:'
@@ -1661,6 +1664,9 @@ data:
       path: Test/AtCoder/abc484_g.test.cpp
       title: Test/AtCoder/abc484_g.test.cpp
     - icon: ':heavy_check_mark:'
+      path: Test/AtCoder/abc487_g.test.cpp
+      title: Test/AtCoder/abc487_g.test.cpp
+    - icon: ':heavy_check_mark:'
       path: Test/AtCoder/abl_e.test.cpp
       title: Test/AtCoder/abl_e.test.cpp
     - icon: ':heavy_check_mark:'
@@ -2265,6 +2271,11 @@ data:
     - icon: ':heavy_check_mark:'
       path: Test/My/Number/EnumerateQuotients/ceilBuild.test.cpp
       title: Test/My/Number/EnumerateQuotients/ceilBuild.test.cpp
+  - name: Test/My/Sequence
+    pages:
+    - icon: ':heavy_check_mark:'
+      path: Test/My/Sequence/InclusionExclusionTransform.test.cpp
+      title: Test/My/Sequence/InclusionExclusionTransform.test.cpp
   - name: Test/My/Utility
     pages:
     - icon: ':heavy_check_mark:'

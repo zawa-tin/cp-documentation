@@ -8,7 +8,16 @@ data:
   - icon: ':heavy_check_mark:'
     path: Src/Sequence/BitwiseOrConvolution.hpp
     title: Src/Sequence/BitwiseOrConvolution.hpp
+  - icon: ':heavy_check_mark:'
+    path: Src/Sequence/InclusionExclusionTransform.hpp
+    title: "\u5305\u9664\u5909\u63DB"
   _extendedVerifiedWith:
+  - icon: ':heavy_check_mark:'
+    path: Test/AtCoder/abc487_g.test.cpp
+    title: Test/AtCoder/abc487_g.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: Test/My/Sequence/InclusionExclusionTransform.test.cpp
+    title: Test/My/Sequence/InclusionExclusionTransform.test.cpp
   - icon: ':heavy_check_mark:'
     path: Test/UC/3-25-J.test.cpp
     title: Test/UC/3-25-J.test.cpp
@@ -44,9 +53,12 @@ data:
   path: Src/Sequence/SubsetTransform.hpp
   requiredBy:
   - Src/Sequence/BitwiseOrConvolution.hpp
+  - Src/Sequence/InclusionExclusionTransform.hpp
   timestamp: '2025-09-23 01:29:51+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
+  - Test/AtCoder/abc487_g.test.cpp
+  - Test/My/Sequence/InclusionExclusionTransform.test.cpp
   - Test/UC/3-25-J.test.cpp
 documentation_of: Src/Sequence/SubsetTransform.hpp
 layout: document

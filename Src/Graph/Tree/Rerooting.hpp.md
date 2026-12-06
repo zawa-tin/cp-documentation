@@ -148,10 +148,10 @@ data:
   timestamp: '2026-10-19 00:51:59+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - Test/LC/tree_path_composite_sum.test.cpp
-  - Test/AOJ/1595.test.cpp
   - Test/AtCoder/arc179_d.test.cpp
   - Test/AtCoder/abc298_h.test.cpp
+  - Test/AOJ/1595.test.cpp
+  - Test/LC/tree_path_composite_sum.test.cpp
 documentation_of: Src/Graph/Tree/Rerooting.hpp
 layout: document
 title: "\u6728DP/\u5168\u65B9\u4F4D\u6728DP"

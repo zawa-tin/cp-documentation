@@ -112,8 +112,8 @@ data:
   timestamp: '2026-11-02 13:53:57+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - Test/AtCoder/aalc001_l.test.cpp
   - Test/AtCoder/abc470_d.test.cpp
+  - Test/AtCoder/aalc001_l.test.cpp
 documentation_of: Src/Algebra/Group/SymmetricGroup.hpp
 layout: document
 title: "\u5BFE\u79F0\u7FA4"
