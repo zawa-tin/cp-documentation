@@ -131,6 +131,9 @@ data:
   - name: Src/DataStructure/DisjointSetUnion
     pages:
     - icon: ':heavy_check_mark:'
+      path: Src/DataStructure/DisjointSetUnion/DSUMergeTree.hpp
+      title: "DSU \u306E\u30DE\u30FC\u30B8\u904E\u7A0B\u306E\u6728"
+    - icon: ':heavy_check_mark:'
       path: Src/DataStructure/DisjointSetUnion/DisjointSetUnion.hpp
       title: Src/DataStructure/DisjointSetUnion/DisjointSetUnion.hpp
     - icon: ':heavy_check_mark:'
@@ -1514,6 +1517,9 @@ data:
       path: Test/AtCoder/abc311_b.test.cpp
       title: Test/AtCoder/abc311_b.test.cpp
     - icon: ':heavy_check_mark:'
+      path: Test/AtCoder/abc314_f.test.cpp
+      title: Test/AtCoder/abc314_f.test.cpp
+    - icon: ':heavy_check_mark:'
       path: Test/AtCoder/abc318_g.test.cpp
       title: ABC318-G Typical Path Problem
     - icon: ':heavy_check_mark:'
@@ -1751,6 +1757,9 @@ data:
     - icon: ':heavy_check_mark:'
       path: Test/AtCoder/ndpc2026_t.test.cpp
       title: Test/AtCoder/ndpc2026_t.test.cpp
+    - icon: ':heavy_check_mark:'
+      path: Test/AtCoder/nikkei2019_qual_e.test.cpp
+      title: Test/AtCoder/nikkei2019_qual_e.test.cpp
     - icon: ':heavy_check_mark:'
       path: Test/AtCoder/pakencamp_2025_day1_l.test.cpp
       title: Test/AtCoder/pakencamp_2025_day1_l.test.cpp
@@ -2309,6 +2318,11 @@ data:
     - icon: ':heavy_check_mark:'
       path: Test/UC/4-9-A.test.cpp
       title: Test/UC/4-9-A.test.cpp
+  - name: Test/vnoi
+    pages:
+    - icon: ':heavy_check_mark:'
+      path: Test/vnoi/icpc26_re_m.test.cpp
+      title: Test/vnoi/icpc26_re_m.test.cpp
   - name: Test/yukicoder
     pages:
     - icon: ':heavy_check_mark:'

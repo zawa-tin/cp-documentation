@@ -6,6 +6,9 @@ data:
     title: "\u6A19\u6E96\u30C7\u30FC\u30BF\u578B\u306E\u30A8\u30A4\u30EA\u30A2\u30B9"
   _extendedRequiredBy:
   - icon: ':heavy_check_mark:'
+    path: Src/DataStructure/DisjointSetUnion/DSUMergeTree.hpp
+    title: "DSU \u306E\u30DE\u30FC\u30B8\u904E\u7A0B\u306E\u6728"
+  - icon: ':heavy_check_mark:'
     path: Src/DataStructure/DisjointSetUnion/MonoidDSU.hpp
     title: Src/DataStructure/DisjointSetUnion/MonoidDSU.hpp
   - icon: ':heavy_check_mark:'
@@ -18,6 +21,9 @@ data:
   - icon: ':heavy_check_mark:'
     path: Test/AOJ/2559.test.cpp
     title: Test/AOJ/2559.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: Test/AtCoder/abc314_f.test.cpp
+    title: Test/AtCoder/abc314_f.test.cpp
   - icon: ':heavy_check_mark:'
     path: Test/AtCoder/abc451_f.test.cpp
     title: Test/AtCoder/abc451_f.test.cpp
@@ -34,6 +40,9 @@ data:
     path: Test/AtCoder/arc197_d.test.cpp
     title: Test/AtCoder/arc197_d.test.cpp
   - icon: ':heavy_check_mark:'
+    path: Test/AtCoder/nikkei2019_qual_e.test.cpp
+    title: Test/AtCoder/nikkei2019_qual_e.test.cpp
+  - icon: ':heavy_check_mark:'
     path: Test/CF/ECR167-F.test.cpp
     title: Test/CF/ECR167-F.test.cpp
   - icon: ':heavy_check_mark:'
@@ -45,6 +54,9 @@ data:
   - icon: ':heavy_check_mark:'
     path: Test/LC/unionfind.test.cpp
     title: Test/LC/unionfind.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: Test/vnoi/icpc26_re_m.test.cpp
+    title: Test/vnoi/icpc26_re_m.test.cpp
   _isVerificationFailed: false
   _pathExtension: hpp
   _verificationStatusIcon: ':heavy_check_mark:'
@@ -110,6 +122,7 @@ data:
   isVerificationFile: false
   path: Src/DataStructure/DisjointSetUnion/DisjointSetUnion.hpp
   requiredBy:
+  - Src/DataStructure/DisjointSetUnion/DSUMergeTree.hpp
   - Src/DataStructure/DisjointSetUnion/MonoidDSU.hpp
   - Src/Graph/Tree/OfflineLowestCommonAncestor.hpp
   - Src/Graph/Tree/MoonTree.hpp
@@ -119,8 +132,11 @@ data:
   - Test/AtCoder/abc451_f.test.cpp
   - Test/AtCoder/abc477_g.test.cpp
   - Test/AtCoder/agc002_d.test.cpp
+  - Test/AtCoder/nikkei2019_qual_e.test.cpp
   - Test/AtCoder/arc197_d.test.cpp
   - Test/AtCoder/abc451_g.test.cpp
+  - Test/AtCoder/abc314_f.test.cpp
+  - Test/vnoi/icpc26_re_m.test.cpp
   - Test/CF/ECR167-F.test.cpp
   - Test/AOJ/2559.test.cpp
   - Test/LC/lca/OfflineLowestCommonAncestor.test.cpp

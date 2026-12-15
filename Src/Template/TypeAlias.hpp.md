@@ -34,6 +34,9 @@ data:
     title: "\u30D0\u30B1\u30C3\u30C8\u5206\u5272\u306B\u3088\u308B\u533A\u9593\u30AF\
       \u30A8\u30EA\u51E6\u7406"
   - icon: ':heavy_check_mark:'
+    path: Src/DataStructure/DisjointSetUnion/DSUMergeTree.hpp
+    title: "DSU \u306E\u30DE\u30FC\u30B8\u904E\u7A0B\u306E\u6728"
+  - icon: ':heavy_check_mark:'
     path: Src/DataStructure/DisjointSetUnion/DisjointSetUnion.hpp
     title: Src/DataStructure/DisjointSetUnion/DisjointSetUnion.hpp
   - icon: ':heavy_check_mark:'
@@ -1239,6 +1242,9 @@ data:
     path: Test/AtCoder/abc311_b.test.cpp
     title: Test/AtCoder/abc311_b.test.cpp
   - icon: ':heavy_check_mark:'
+    path: Test/AtCoder/abc314_f.test.cpp
+    title: Test/AtCoder/abc314_f.test.cpp
+  - icon: ':heavy_check_mark:'
     path: Test/AtCoder/abc318_g.test.cpp
     title: ABC318-G Typical Path Problem
   - icon: ':heavy_check_mark:'
@@ -1470,6 +1476,9 @@ data:
   - icon: ':heavy_check_mark:'
     path: Test/AtCoder/ndpc2026_t.test.cpp
     title: Test/AtCoder/ndpc2026_t.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: Test/AtCoder/nikkei2019_qual_e.test.cpp
+    title: Test/AtCoder/nikkei2019_qual_e.test.cpp
   - icon: ':heavy_check_mark:'
     path: Test/AtCoder/pakencamp_2025_day1_l.test.cpp
     title: Test/AtCoder/pakencamp_2025_day1_l.test.cpp
@@ -1966,6 +1975,9 @@ data:
     path: Test/UC/4-9-A.test.cpp
     title: Test/UC/4-9-A.test.cpp
   - icon: ':heavy_check_mark:'
+    path: Test/vnoi/icpc26_re_m.test.cpp
+    title: Test/vnoi/icpc26_re_m.test.cpp
+  - icon: ':heavy_check_mark:'
     path: Test/yukicoder/117.test.cpp
     title: Test/yukicoder/117.test.cpp
   - icon: ':heavy_check_mark:'
@@ -2194,6 +2206,7 @@ data:
   - Src/DataStructure/Wavelet/RangeAggregation.hpp
   - Src/DataStructure/Wavelet/WaveletMatrix.hpp
   - Src/DataStructure/DisjointSetUnion/UndoableDisjointSetUnion.hpp
+  - Src/DataStructure/DisjointSetUnion/DSUMergeTree.hpp
   - Src/DataStructure/DisjointSetUnion/DisjointSetUnion.hpp
   - Src/DataStructure/DisjointSetUnion/PotentializedDisjointSetUnion.hpp
   - Src/DataStructure/DisjointSetUnion/MonoidDSU.hpp
@@ -2391,6 +2404,7 @@ data:
   - Test/AtCoder/arc165_c.test.cpp
   - Test/AtCoder/abc331_f.test.cpp
   - Test/AtCoder/abc223_h.test.cpp
+  - Test/AtCoder/nikkei2019_qual_e.test.cpp
   - Test/AtCoder/abc132_f.test.cpp
   - Test/AtCoder/abc385_g.test.cpp
   - Test/AtCoder/abc165_f.test.cpp
@@ -2455,11 +2469,13 @@ data:
   - Test/AtCoder/abc296_g.test.cpp
   - Test/AtCoder/abc434_d.test.cpp
   - Test/AtCoder/abc259_b.test.cpp
+  - Test/AtCoder/abc314_f.test.cpp
   - Test/AtCoder/fps24_q.test.cpp
   - Test/AtCoder/abc261_f.test.cpp
   - Test/AtCoder/abc238_c.test.cpp
   - Test/AtCoder/abc263_g.test.cpp
   - Test/AtCoder/abc340_e.test.cpp
+  - Test/vnoi/icpc26_re_m.test.cpp
   - Test/Manual/abc252_e.test.cpp
   - Test/Manual/practice2_e.test.cpp
   - Test/Manual/abc004_d.test.cpp

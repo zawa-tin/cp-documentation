@@ -34,6 +34,9 @@ data:
     path: Test/LC/vertex_add_path_sum.test.cpp
     title: Test/LC/vertex_add_path_sum.test.cpp
   - icon: ':heavy_check_mark:'
+    path: Test/vnoi/icpc26_re_m.test.cpp
+    title: Test/vnoi/icpc26_re_m.test.cpp
+  - icon: ':heavy_check_mark:'
     path: Test/yukicoder/3189.test.cpp
     title: Test/yukicoder/3189.test.cpp
   _isVerificationFailed: false
@@ -231,6 +234,7 @@ data:
   - Test/yukicoder/3189.test.cpp
   - Test/AtCoder/abc298_h.test.cpp
   - Test/AtCoder/abc479_e.test.cpp
+  - Test/vnoi/icpc26_re_m.test.cpp
   - Test/AOJ/2559.test.cpp
   - Test/AOJ/0465.test.cpp
   - Test/AOJ/2450.test.cpp
