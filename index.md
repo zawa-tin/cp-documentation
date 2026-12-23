@@ -907,6 +907,9 @@ data:
       path: Src/Sequence/RunLengthEncoding.hpp
       title: "\u9023\u9577\u5727\u7E2E"
     - icon: ':heavy_check_mark:'
+      path: Src/Sequence/SubsetSum.hpp
+      title: "\u90E8\u5206\u548C\u554F\u984C (Subset Sum)"
+    - icon: ':heavy_check_mark:'
       path: Src/Sequence/SubsetTransform.hpp
       title: "Subset Zeta/Mobius Transform ( $U$ \u306E\u65B9\u3078\u96C6\u3081\u308B\
         \u3084\u3064 )"
@@ -1386,6 +1389,9 @@ data:
     - icon: ':heavy_check_mark:'
       path: Test/AtCoder/abc221_f.test.cpp
       title: Test/AtCoder/abc221_f.test.cpp
+    - icon: ':heavy_check_mark:'
+      path: Test/AtCoder/abc221_g.test.cpp
+      title: Test/AtCoder/abc221_g.test.cpp
     - icon: ':heavy_check_mark:'
       path: Test/AtCoder/abc222_g.test.cpp
       title: Test/AtCoder/abc222_g.test.cpp
@@ -2285,6 +2291,9 @@ data:
     - icon: ':heavy_check_mark:'
       path: Test/My/Sequence/InclusionExclusionTransform.test.cpp
       title: Test/My/Sequence/InclusionExclusionTransform.test.cpp
+    - icon: ':heavy_check_mark:'
+      path: Test/My/Sequence/SubsetSum.test.cpp
+      title: Test/My/Sequence/SubsetSum.test.cpp
   - name: Test/My/Utility
     pages:
     - icon: ':heavy_check_mark:'

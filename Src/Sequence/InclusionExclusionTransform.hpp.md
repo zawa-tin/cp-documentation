@@ -54,8 +54,8 @@ data:
   timestamp: '2026-12-06 13:57:31+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - Test/AtCoder/abc487_g.test.cpp
   - Test/My/Sequence/InclusionExclusionTransform.test.cpp
+  - Test/AtCoder/abc487_g.test.cpp
 documentation_of: Src/Sequence/InclusionExclusionTransform.hpp
 layout: document
 title: "\u5305\u9664\u5909\u63DB"

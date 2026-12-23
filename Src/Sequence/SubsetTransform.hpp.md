@@ -52,14 +52,14 @@ data:
   isVerificationFile: false
   path: Src/Sequence/SubsetTransform.hpp
   requiredBy:
-  - Src/Sequence/BitwiseOrConvolution.hpp
   - Src/Sequence/InclusionExclusionTransform.hpp
+  - Src/Sequence/BitwiseOrConvolution.hpp
   timestamp: '2025-09-23 01:29:51+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - Test/AtCoder/abc487_g.test.cpp
-  - Test/My/Sequence/InclusionExclusionTransform.test.cpp
   - Test/UC/3-25-J.test.cpp
+  - Test/My/Sequence/InclusionExclusionTransform.test.cpp
+  - Test/AtCoder/abc487_g.test.cpp
 documentation_of: Src/Sequence/SubsetTransform.hpp
 layout: document
 title: "Subset Zeta/Mobius Transform ( $U$ \u306E\u65B9\u3078\u96C6\u3081\u308B\u3084\
