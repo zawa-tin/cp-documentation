@@ -49,8 +49,8 @@ data:
   timestamp: '2026-10-07 23:31:46+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - Test/AtCoder/abc429_f.test.cpp
   - Test/AtCoder/abc445_f.test.cpp
+  - Test/AtCoder/abc429_f.test.cpp
 documentation_of: Src/Algebra/Ring/MinPlusSemiring.hpp
 layout: document
 redirect_from:

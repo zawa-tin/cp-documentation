@@ -122,26 +122,26 @@ data:
   isVerificationFile: false
   path: Src/DataStructure/DisjointSetUnion/DisjointSetUnion.hpp
   requiredBy:
+  - Src/Graph/Tree/MoonTree.hpp
+  - Src/Graph/Tree/OfflineLowestCommonAncestor.hpp
   - Src/DataStructure/DisjointSetUnion/DSUMergeTree.hpp
   - Src/DataStructure/DisjointSetUnion/MonoidDSU.hpp
-  - Src/Graph/Tree/OfflineLowestCommonAncestor.hpp
-  - Src/Graph/Tree/MoonTree.hpp
   timestamp: '2026-09-30 13:13:45+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
   - Test/AOJ/2559.test.cpp
-  - Test/vnoi/icpc26_re_m.test.cpp
-  - Test/LC/lca/OfflineLowestCommonAncestor.test.cpp
-  - Test/LC/incremental_scc.test.cpp
-  - Test/LC/unionfind.test.cpp
   - Test/CF/ECR167-F.test.cpp
-  - Test/AtCoder/arc197_d.test.cpp
-  - Test/AtCoder/abc477_g.test.cpp
-  - Test/AtCoder/abc451_g.test.cpp
   - Test/AtCoder/agc002_d.test.cpp
-  - Test/AtCoder/nikkei2019_qual_e.test.cpp
+  - Test/AtCoder/abc451_g.test.cpp
   - Test/AtCoder/abc451_f.test.cpp
   - Test/AtCoder/abc314_f.test.cpp
+  - Test/AtCoder/nikkei2019_qual_e.test.cpp
+  - Test/AtCoder/arc197_d.test.cpp
+  - Test/AtCoder/abc477_g.test.cpp
+  - Test/vnoi/icpc26_re_m.test.cpp
+  - Test/LC/unionfind.test.cpp
+  - Test/LC/incremental_scc.test.cpp
+  - Test/LC/lca/OfflineLowestCommonAncestor.test.cpp
 documentation_of: Src/DataStructure/DisjointSetUnion/DisjointSetUnion.hpp
 layout: document
 redirect_from:

@@ -60,9 +60,9 @@ data:
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
   - Test/AOJ/3369.test.cpp
-  - Test/LC/matrix_det.test.cpp
   - Test/CF/ECR157-F.test.cpp
   - Test/AtCoder/aalc001_o.test.cpp
+  - Test/LC/matrix_det.test.cpp
 documentation_of: Src/Algebra/Ring/UsualRing.hpp
 layout: document
 redirect_from:

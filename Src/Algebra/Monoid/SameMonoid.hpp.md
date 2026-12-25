@@ -64,8 +64,8 @@ data:
   timestamp: '2024-02-25 01:37:51+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - Test/Manual/aoj3326.test.cpp
   - Test/CF/EC162-D.test.cpp
+  - Test/Manual/aoj3326.test.cpp
   - Test/AtCoder/abc484_f.test.cpp
 documentation_of: Src/Algebra/Monoid/SameMonoid.hpp
 layout: document
