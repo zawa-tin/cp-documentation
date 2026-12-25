@@ -138,4 +138,5 @@ $$
 
 ## 更新履歴
 
-- 2026/12/26: 実装。Library Checker の Mul Modp Convolution と AtCoder Beginner Contest 335 G で verify。
+- 2026/12/26: 実装。Library Checker の Mul Modp Convolution と AtCoder Beginner Contest 335 G で verify。(ドキュメントはAI生成)
+
