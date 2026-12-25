@@ -586,10 +586,14 @@ data:
   - icon: ':heavy_check_mark:'
     path: Src/Number/ModInt.hpp
     title: Src/Number/ModInt.hpp
-  - icon: ':heavy_check_mark:'
+  - icon: ':question:'
+    path: Src/Number/MultiplicativeGroupModPrime.hpp
+    title: "\u7D20\u6570 $P$ \u3092\u6CD5\u3068\u3059\u308B\u4E57\u6CD5\u7FA4 $\\\
+      mathbb{F}_P^\\times$"
+  - icon: ':question:'
     path: Src/Number/PrimeFactor.hpp
     title: Src/Number/PrimeFactor.hpp
-  - icon: ':heavy_check_mark:'
+  - icon: ':question:'
     path: Src/Number/PrimeFactorize.hpp
     title: Src/Number/PrimeFactorize.hpp
   - icon: ':heavy_check_mark:'
@@ -1268,6 +1272,9 @@ data:
   - icon: ':heavy_check_mark:'
     path: Test/AtCoder/abc334_g.test.cpp
     title: Test/AtCoder/abc334_g.test.cpp
+  - icon: ':x:'
+    path: Test/AtCoder/abc335_g.test.cpp
+    title: Test/AtCoder/abc335_g.test.cpp
   - icon: ':heavy_check_mark:'
     path: Test/AtCoder/abc339_g.test.cpp
     title: Test/AtCoder/abc339_g.test.cpp
@@ -1705,6 +1712,9 @@ data:
     path: Test/LC/matrix_det.test.cpp
     title: Test/LC/matrix_det.test.cpp
   - icon: ':heavy_check_mark:'
+    path: Test/LC/mul_modp_convolution.test.cpp
+    title: Test/LC/mul_modp_convolution.test.cpp
+  - icon: ':heavy_check_mark:'
     path: Test/LC/multipoint_evaluation.test.cpp
     title: Test/LC/multipoint_evaluation.test.cpp
   - icon: ':heavy_check_mark:'
@@ -2001,9 +2011,9 @@ data:
   - icon: ':heavy_check_mark:'
     path: Test/yukicoder/3228.test.cpp
     title: Test/yukicoder/3228.test.cpp
-  _isVerificationFailed: false
+  _isVerificationFailed: true
   _pathExtension: hpp
-  _verificationStatusIcon: ':heavy_check_mark:'
+  _verificationStatusIcon: ':question:'
   attributes:
     links: []
   bundledCode: '#line 2 "Src/Template/TypeAlias.hpp"
@@ -2325,9 +2335,10 @@ data:
   - Src/Number/GCDConvolution.hpp
   - Src/Number/ModInt.hpp
   - Src/Number/PrimeFactor.hpp
+  - Src/Number/MultiplicativeGroupModPrime.hpp
   - Src/Number/SternBrocotTree.hpp
   timestamp: '2023-06-01 19:19:31+09:00'
-  verificationStatus: LIBRARY_ALL_AC
+  verificationStatus: LIBRARY_SOME_WA
   verifiedWith:
   - Test/UC/3-37-M.test.cpp
   - Test/UC/4-17-K.test.cpp
@@ -2500,6 +2511,7 @@ data:
   - Test/LC/inv_of_formal_power_series_sparse.test.cpp
   - Test/LC/static_range_mode_query.test.cpp
   - Test/LC/aplusb.test.cpp
+  - Test/LC/mul_modp_convolution.test.cpp
   - Test/LC/lca/LowestCommonAncestor.test.cpp
   - Test/LC/lca/OfflineLowestCommonAncestor.test.cpp
   - Test/LC/lca/HeavyLightDecomposition.test.cpp
@@ -2702,6 +2714,7 @@ data:
   - Test/AtCoder/abc298_h.test.cpp
   - Test/AtCoder/abc429_e.test.cpp
   - Test/AtCoder/abc223_h.test.cpp
+  - Test/AtCoder/abc335_g.test.cpp
   - Test/AtCoder/abc269_h.test.cpp
   - Test/AtCoder/abc487_g.test.cpp
   - Test/AtCoder/abc287_g.test.cpp

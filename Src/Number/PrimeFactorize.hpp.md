@@ -1,23 +1,33 @@
 ---
 data:
   _extendedDependsOn:
-  - icon: ':heavy_check_mark:'
+  - icon: ':question:'
     path: Src/Number/PrimeFactor.hpp
     title: Src/Number/PrimeFactor.hpp
-  - icon: ':heavy_check_mark:'
+  - icon: ':question:'
     path: Src/Template/TypeAlias.hpp
     title: "\u6A19\u6E96\u30C7\u30FC\u30BF\u578B\u306E\u30A8\u30A4\u30EA\u30A2\u30B9"
-  _extendedRequiredBy: []
+  _extendedRequiredBy:
+  - icon: ':question:'
+    path: Src/Number/MultiplicativeGroupModPrime.hpp
+    title: "\u7D20\u6570 $P$ \u3092\u6CD5\u3068\u3059\u308B\u4E57\u6CD5\u7FA4 $\\\
+      mathbb{F}_P^\\times$"
   _extendedVerifiedWith:
   - icon: ':heavy_check_mark:'
     path: Test/AOJ/2706.test.cpp
     title: "AOJ2706 \u5E7E\u4F55\u554F\u984C\u3092\u89E3\u3053\u3046"
+  - icon: ':x:'
+    path: Test/AtCoder/abc335_g.test.cpp
+    title: Test/AtCoder/abc335_g.test.cpp
   - icon: ':heavy_check_mark:'
     path: Test/AtCoder/abc349_f.test.cpp
     title: ABC349-F Subsequence LCM
-  _isVerificationFailed: false
+  - icon: ':heavy_check_mark:'
+    path: Test/LC/mul_modp_convolution.test.cpp
+    title: Test/LC/mul_modp_convolution.test.cpp
+  _isVerificationFailed: true
   _pathExtension: hpp
-  _verificationStatusIcon: ':heavy_check_mark:'
+  _verificationStatusIcon: ':question:'
   attributes:
     links: []
   bundledCode: "#line 2 \"Src/Number/PrimeFactorize.hpp\"\n\n#line 2 \"Src/Template/TypeAlias.hpp\"\
@@ -63,12 +73,15 @@ data:
   - Src/Number/PrimeFactor.hpp
   isVerificationFile: false
   path: Src/Number/PrimeFactorize.hpp
-  requiredBy: []
+  requiredBy:
+  - Src/Number/MultiplicativeGroupModPrime.hpp
   timestamp: '2024-06-30 19:07:00+09:00'
-  verificationStatus: LIBRARY_ALL_AC
+  verificationStatus: LIBRARY_SOME_WA
   verifiedWith:
   - Test/AOJ/2706.test.cpp
+  - Test/LC/mul_modp_convolution.test.cpp
   - Test/AtCoder/abc349_f.test.cpp
+  - Test/AtCoder/abc335_g.test.cpp
 documentation_of: Src/Number/PrimeFactorize.hpp
 layout: document
 redirect_from:

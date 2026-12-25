@@ -1,14 +1,18 @@
 ---
 data:
   _extendedDependsOn:
-  - icon: ':heavy_check_mark:'
+  - icon: ':question:'
     path: Src/Template/TypeAlias.hpp
     title: "\u6A19\u6E96\u30C7\u30FC\u30BF\u578B\u306E\u30A8\u30A4\u30EA\u30A2\u30B9"
   _extendedRequiredBy:
   - icon: ':heavy_check_mark:'
     path: Src/Number/LinearSieve.hpp
     title: "\u7DDA\u5F62\u7BE9 (osa-k\u7D20\u56E0\u6570\u5206\u89E3)"
-  - icon: ':heavy_check_mark:'
+  - icon: ':question:'
+    path: Src/Number/MultiplicativeGroupModPrime.hpp
+    title: "\u7D20\u6570 $P$ \u3092\u6CD5\u3068\u3059\u308B\u4E57\u6CD5\u7FA4 $\\\
+      mathbb{F}_P^\\times$"
+  - icon: ':question:'
     path: Src/Number/PrimeFactorize.hpp
     title: Src/Number/PrimeFactorize.hpp
   _extendedVerifiedWith:
@@ -21,6 +25,9 @@ data:
   - icon: ':heavy_check_mark:'
     path: Test/AtCoder/abc177_e.test.cpp
     title: Test/AtCoder/abc177_e.test.cpp
+  - icon: ':x:'
+    path: Test/AtCoder/abc335_g.test.cpp
+    title: Test/AtCoder/abc335_g.test.cpp
   - icon: ':heavy_check_mark:'
     path: Test/AtCoder/abc349_f.test.cpp
     title: ABC349-F Subsequence LCM
@@ -37,9 +44,12 @@ data:
   - icon: ':heavy_check_mark:'
     path: Test/CF/CF902-B.test.cpp
     title: Test/CF/CF902-B.test.cpp
-  _isVerificationFailed: false
+  - icon: ':heavy_check_mark:'
+    path: Test/LC/mul_modp_convolution.test.cpp
+    title: Test/LC/mul_modp_convolution.test.cpp
+  _isVerificationFailed: true
   _pathExtension: hpp
-  _verificationStatusIcon: ':heavy_check_mark:'
+  _verificationStatusIcon: ':question:'
   attributes:
     links: []
   bundledCode: "#line 2 \"Src/Number/PrimeFactor.hpp\"\n\n#line 2 \"Src/Template/TypeAlias.hpp\"\
@@ -80,10 +90,12 @@ data:
   requiredBy:
   - Src/Number/PrimeFactorize.hpp
   - Src/Number/LinearSieve.hpp
+  - Src/Number/MultiplicativeGroupModPrime.hpp
   timestamp: '2024-06-30 19:07:00+09:00'
-  verificationStatus: LIBRARY_ALL_AC
+  verificationStatus: LIBRARY_SOME_WA
   verifiedWith:
   - Test/AOJ/2706.test.cpp
+  - Test/LC/mul_modp_convolution.test.cpp
   - Test/CF/CF902-B.test.cpp
   - Test/CF/CF1070-F.test.cpp
   - Test/AtCoder/ndpc2026_l.test.cpp
@@ -91,6 +103,7 @@ data:
   - Test/AtCoder/abc349_f.test.cpp
   - Test/AtCoder/abc170_d.test.cpp
   - Test/AtCoder/arc185_e.test.cpp
+  - Test/AtCoder/abc335_g.test.cpp
 documentation_of: Src/Number/PrimeFactor.hpp
 layout: document
 redirect_from:
