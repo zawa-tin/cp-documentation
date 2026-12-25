@@ -1,18 +1,18 @@
 ---
 data:
   _extendedDependsOn:
-  - icon: ':question:'
+  - icon: ':heavy_check_mark:'
     path: Src/Template/TypeAlias.hpp
     title: "\u6A19\u6E96\u30C7\u30FC\u30BF\u578B\u306E\u30A8\u30A4\u30EA\u30A2\u30B9"
   _extendedRequiredBy:
   - icon: ':heavy_check_mark:'
     path: Src/Number/LinearSieve.hpp
     title: "\u7DDA\u5F62\u7BE9 (osa-k\u7D20\u56E0\u6570\u5206\u89E3)"
-  - icon: ':question:'
+  - icon: ':heavy_check_mark:'
     path: Src/Number/MultiplicativeGroupModPrime.hpp
     title: "\u7D20\u6570 $P$ \u3092\u6CD5\u3068\u3059\u308B\u4E57\u6CD5\u7FA4 $\\\
       mathbb{F}_P^\\times$"
-  - icon: ':question:'
+  - icon: ':heavy_check_mark:'
     path: Src/Number/PrimeFactorize.hpp
     title: Src/Number/PrimeFactorize.hpp
   _extendedVerifiedWith:
@@ -25,7 +25,7 @@ data:
   - icon: ':heavy_check_mark:'
     path: Test/AtCoder/abc177_e.test.cpp
     title: Test/AtCoder/abc177_e.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: Test/AtCoder/abc335_g.test.cpp
     title: Test/AtCoder/abc335_g.test.cpp
   - icon: ':heavy_check_mark:'
@@ -47,9 +47,9 @@ data:
   - icon: ':heavy_check_mark:'
     path: Test/LC/mul_modp_convolution.test.cpp
     title: Test/LC/mul_modp_convolution.test.cpp
-  _isVerificationFailed: true
+  _isVerificationFailed: false
   _pathExtension: hpp
-  _verificationStatusIcon: ':question:'
+  _verificationStatusIcon: ':heavy_check_mark:'
   attributes:
     links: []
   bundledCode: "#line 2 \"Src/Number/PrimeFactor.hpp\"\n\n#line 2 \"Src/Template/TypeAlias.hpp\"\
@@ -92,7 +92,7 @@ data:
   - Src/Number/LinearSieve.hpp
   - Src/Number/MultiplicativeGroupModPrime.hpp
   timestamp: '2024-06-30 19:07:00+09:00'
-  verificationStatus: LIBRARY_SOME_WA
+  verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
   - Test/AOJ/2706.test.cpp
   - Test/LC/mul_modp_convolution.test.cpp

@@ -5,7 +5,7 @@ data:
     path: Src/Graph/Tree/SubtreesHash.hpp
     title: "\u6839\u4ED8\u304D\u6728\u306E\u5404\u90E8\u5206\u6728\u3092\u30CF\u30C3\
       \u30B7\u30E5\u5024\u306B\u5909\u63DB\u3057\u305F\u5217"
-  - icon: ':question:'
+  - icon: ':heavy_check_mark:'
     path: Src/Template/TypeAlias.hpp
     title: "\u6A19\u6E96\u30C7\u30FC\u30BF\u578B\u306E\u30A8\u30A4\u30EA\u30A2\u30B9"
   _extendedRequiredBy: []

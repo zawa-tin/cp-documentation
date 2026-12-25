@@ -1,24 +1,24 @@
 ---
 data:
   _extendedDependsOn:
-  - icon: ':question:'
+  - icon: ':heavy_check_mark:'
     path: Src/Number/MultiplicativeGroupModPrime.hpp
     title: "\u7D20\u6570 $P$ \u3092\u6CD5\u3068\u3059\u308B\u4E57\u6CD5\u7FA4 $\\\
       mathbb{F}_P^\\times$"
-  - icon: ':question:'
+  - icon: ':heavy_check_mark:'
     path: Src/Number/PrimeFactor.hpp
     title: Src/Number/PrimeFactor.hpp
-  - icon: ':question:'
+  - icon: ':heavy_check_mark:'
     path: Src/Number/PrimeFactorize.hpp
     title: Src/Number/PrimeFactorize.hpp
-  - icon: ':question:'
+  - icon: ':heavy_check_mark:'
     path: Src/Template/TypeAlias.hpp
     title: "\u6A19\u6E96\u30C7\u30FC\u30BF\u578B\u306E\u30A8\u30A4\u30EA\u30A2\u30B9"
   _extendedRequiredBy: []
   _extendedVerifiedWith: []
-  _isVerificationFailed: true
+  _isVerificationFailed: false
   _pathExtension: cpp
-  _verificationStatusIcon: ':x:'
+  _verificationStatusIcon: ':heavy_check_mark:'
   attributes:
     '*NOT_SPECIAL_COMMENTS*': ''
     PROBLEM: https://judge.yosupo.jp/problem/aplusb
@@ -106,7 +106,7 @@ data:
     \                continue;\n            zeta[it-ds.begin()]+=zeta[i];\n      \
     \  }\n    long long ans=0;\n    for (int i=0;i<ssize(ds);i++)\n        ans+=(long\
     \ long)cnt[i]*zeta[i];\n    cout<<ans<<'\\n';\n#else\n    int a,b;\n    cin>>a>>b;\n\
-    #endif\n}\n"
+    \    cout<<a+b<<'\\n';\n#endif\n}\n"
   code: "// #define PROBLEM \"https://atcoder.jp/contests/abc335/tasks/abc335_g\"\n\
     #define PROBLEM \"https://judge.yosupo.jp/problem/aplusb\"\n/*\n * AtCoder Beginner\
     \ Contest 335 G - Discrete Logarithm Problems\n * https://atcoder.jp/contests/abc335/submissions/81660278\n\
@@ -126,7 +126,7 @@ data:
     \                continue;\n            zeta[it-ds.begin()]+=zeta[i];\n      \
     \  }\n    long long ans=0;\n    for (int i=0;i<ssize(ds);i++)\n        ans+=(long\
     \ long)cnt[i]*zeta[i];\n    cout<<ans<<'\\n';\n#else\n    int a,b;\n    cin>>a>>b;\n\
-    #endif\n}\n"
+    \    cout<<a+b<<'\\n';\n#endif\n}\n"
   dependsOn:
   - Src/Number/MultiplicativeGroupModPrime.hpp
   - Src/Number/PrimeFactorize.hpp
@@ -135,8 +135,8 @@ data:
   isVerificationFile: true
   path: Test/AtCoder/abc335_g.test.cpp
   requiredBy: []
-  timestamp: '2026-12-26 01:36:34+09:00'
-  verificationStatus: TEST_WRONG_ANSWER
+  timestamp: '2026-12-26 01:43:02+09:00'
+  verificationStatus: TEST_ACCEPTED
   verifiedWith: []
 documentation_of: Test/AtCoder/abc335_g.test.cpp
 layout: document
