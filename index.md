@@ -715,6 +715,10 @@ data:
       path: Src/Graph/Tree/EulerTour.hpp
       title: Src/Graph/Tree/EulerTour.hpp
     - icon: ':heavy_check_mark:'
+      path: Src/Graph/Tree/FrequencyTableOfTreeDistance.hpp
+      title: "Frequency Table of Tree Distance (\u6728\u306E\u8DDD\u96E2\u306E\u5EA6\
+        \u6570\u5206\u5E03)"
+    - icon: ':heavy_check_mark:'
       path: Src/Graph/Tree/HeavyLightDecomposition.hpp
       title: Heavy Light Decomposition
     - icon: ':heavy_check_mark:'

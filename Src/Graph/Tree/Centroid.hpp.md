@@ -10,9 +10,6 @@ data:
     title: "\u6728\u4E0A\u306E\u7B49\u9AD8\u7DDA\u30AF\u30A8\u30EA"
   _extendedVerifiedWith:
   - icon: ':heavy_check_mark:'
-    path: Test/LC/frequency_table_of_tree_distance.test.cpp
-    title: Test/LC/frequency_table_of_tree_distance.test.cpp
-  - icon: ':heavy_check_mark:'
     path: Test/LC/vertex_add_range_contour_sum_on_tree.test.cpp
     title: Test/LC/vertex_add_range_contour_sum_on_tree.test.cpp
   - icon: ':heavy_check_mark:'
@@ -107,11 +104,10 @@ data:
   timestamp: '2024-12-06 16:40:42+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - Test/Manual/abc291_h.test.cpp
   - Test/Manual/yahoo_procon2018_final_c.test.cpp
-  - Test/LC/frequency_table_of_tree_distance.test.cpp
-  - Test/LC/vertex_add_range_contour_sum_on_tree.test.cpp
+  - Test/Manual/abc291_h.test.cpp
   - Test/LC/vertex_get_range_contour_add_on_tree.test.cpp
+  - Test/LC/vertex_add_range_contour_sum_on_tree.test.cpp
 documentation_of: Src/Graph/Tree/Centroid.hpp
 layout: document
 title: "\u6728\u306E\u91CD\u5FC3"
