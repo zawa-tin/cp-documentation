@@ -22,7 +22,9 @@ $G$ には頂点番号が $0$ 以上 $N$ 未満の重みなし無向木を隣接
 
 ```cpp
 // 頂点 0 を中心とする星
-std::vector<std::vector<int>> G{{1, 2, 3}, {0}, {0}, {0}};
+std::vector<std::vector<int>> G{
+    {1, 2, 3}, {0}, {0}, {0}
+};
 auto ans = zawa::FrequencyTableOfTreeDistance(G);
 // ans = {0, 3, 3, 0}
 ```
