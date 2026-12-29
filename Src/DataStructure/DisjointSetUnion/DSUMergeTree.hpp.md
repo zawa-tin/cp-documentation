@@ -140,9 +140,9 @@ data:
   timestamp: '2026-12-15 19:49:43+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - Test/vnoi/icpc26_re_m.test.cpp
-  - Test/AtCoder/nikkei2019_qual_e.test.cpp
   - Test/AtCoder/abc314_f.test.cpp
+  - Test/AtCoder/nikkei2019_qual_e.test.cpp
+  - Test/vnoi/icpc26_re_m.test.cpp
 documentation_of: Src/DataStructure/DisjointSetUnion/DSUMergeTree.hpp
 layout: document
 title: "DSU \u306E\u30DE\u30FC\u30B8\u904E\u7A0B\u306E\u6728"

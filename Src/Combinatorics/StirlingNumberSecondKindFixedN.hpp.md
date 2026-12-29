@@ -47,8 +47,8 @@ data:
   timestamp: '2026-10-01 22:30:00+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - Test/LC/stirling_number_of_the_second_kind.test.cpp
   - Test/TUNA/HUPC2025-K.test.cpp
+  - Test/LC/stirling_number_of_the_second_kind.test.cpp
 documentation_of: Src/Combinatorics/StirlingNumberSecondKindFixedN.hpp
 layout: document
 title: "\u30B9\u30BF\u30FC\u30EA\u30F3\u30B0\u6570\u306B\u95A2\u3059\u308B\u30E1\u30E2"
