@@ -171,12 +171,13 @@ data:
     \ std::less<T>>\nrequires std::strict_weak_order<Comp, const T&, const T&>\nclass\
     \ BinaryHeap {\nprivate:\n\n    Comp m_comp;\n\n    std::vector<T> m_dat;\n\n\
     public:\n\n    inline usize size() const {\n        return m_dat.size() - 1;\n\
-    \    }\n\n    inline bool empty() const {\n        return m_dat.size() == 1;\n\
+    \    }\n\n    inline bool empty() const {\n        return m_dat.size() <= 1;\n\
     \    }\n\n    inline const Comp& comp() const {\n        return m_comp;\n    }\n\
     \n    using const_iterator = typename decltype(m_dat)::const_iterator;\n\n   \
     \ const_iterator begin() const {\n        return m_dat.begin() + 1;\n    }\n\n\
     \    const_iterator end() const {\n        return m_dat.end();\n    }\n\n    BinaryHeap(Comp\
-    \ comp = {}) \n        : m_comp{comp}, m_dat(1) {}\n\n    template <std::forward_iterator\
+    \ comp = {}) \n        : m_comp{comp}, m_dat{} {\n            m_dat.reserve(2);\n\
+    \            m_dat.resize(1);\n        }\n\n    template <std::forward_iterator\
     \ It>\n    requires std::same_as<std::iter_value_t<It>, T>\n    BinaryHeap(It\
     \ first, It last, Comp comp = {}) \n        : m_comp{comp}, m_dat(1) {\n     \
     \   m_dat.insert(m_dat.end(), first, last);\n        build();\n    }\n\n    BinaryHeap(std::vector<T>&&\
@@ -397,7 +398,7 @@ data:
   isVerificationFile: true
   path: Test/LC/vertex_get_range_contour_add_on_tree.test.cpp
   requiredBy: []
-  timestamp: '2026-05-04 13:04:46+09:00'
+  timestamp: '2026-12-31 17:05:41+09:00'
   verificationStatus: TEST_ACCEPTED
   verifiedWith: []
 documentation_of: Test/LC/vertex_get_range_contour_add_on_tree.test.cpp

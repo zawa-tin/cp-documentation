@@ -85,8 +85,8 @@ data:
   isVerificationFile: false
   path: Src/FPS/BostanMori.hpp
   requiredBy:
-  - Src/Sequence/BMBM.hpp
   - Src/FPS/KthTerm.hpp
+  - Src/Sequence/BMBM.hpp
   timestamp: '2026-01-03 22:37:32+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:

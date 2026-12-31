@@ -110,8 +110,8 @@ data:
   timestamp: '2026-12-23 19:24:12+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - Test/My/Sequence/SubsetSum.test.cpp
   - Test/AtCoder/abc221_g.test.cpp
+  - Test/My/Sequence/SubsetSum.test.cpp
 documentation_of: Src/Sequence/SubsetSum.hpp
 layout: document
 title: "\u90E8\u5206\u548C\u554F\u984C (Subset Sum)"

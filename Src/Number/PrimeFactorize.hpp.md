@@ -78,9 +78,9 @@ data:
   timestamp: '2024-06-30 19:07:00+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - Test/AOJ/2706.test.cpp
   - Test/AtCoder/abc335_g.test.cpp
   - Test/AtCoder/abc349_f.test.cpp
+  - Test/AOJ/2706.test.cpp
   - Test/LC/mul_modp_convolution.test.cpp
 documentation_of: Src/Number/PrimeFactorize.hpp
 layout: document

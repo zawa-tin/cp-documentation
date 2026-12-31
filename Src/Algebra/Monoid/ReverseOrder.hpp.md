@@ -66,9 +66,9 @@ data:
   timestamp: '2026-10-05 23:32:50+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - Test/AOJ/0478.test.cpp
-  - Test/AOJ/2450.test.cpp
   - Test/AtCoder/aalc001_o.test.cpp
+  - Test/AOJ/2450.test.cpp
+  - Test/AOJ/0478.test.cpp
 documentation_of: Src/Algebra/Monoid/ReverseOrder.hpp
 layout: document
 redirect_from:

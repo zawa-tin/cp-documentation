@@ -104,8 +104,8 @@ data:
   timestamp: '2024-12-06 16:40:42+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - Test/Manual/abc291_h.test.cpp
   - Test/Manual/yahoo_procon2018_final_c.test.cpp
+  - Test/Manual/abc291_h.test.cpp
   - Test/LC/vertex_add_range_contour_sum_on_tree.test.cpp
   - Test/LC/vertex_get_range_contour_add_on_tree.test.cpp
 documentation_of: Src/Graph/Tree/Centroid.hpp

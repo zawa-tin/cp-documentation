@@ -18,6 +18,9 @@ data:
     path: Test/AtCoder/abc440_f.test.cpp
     title: Test/AtCoder/abc440_f.test.cpp
   - icon: ':heavy_check_mark:'
+    path: Test/AtCoder/agc030_b.test.cpp
+    title: Test/AtCoder/agc030_b.test.cpp
+  - icon: ':heavy_check_mark:'
     path: Test/AtCoder/arc196_a.test.cpp
     title: Test/AtCoder/arc196_a.test.cpp
   - icon: ':heavy_check_mark:'
@@ -53,6 +56,7 @@ data:
   - Test/CF/CF1070-F.test.cpp
   - Test/AtCoder/arc196_a.test.cpp
   - Test/AtCoder/abc440_f.test.cpp
+  - Test/AtCoder/agc030_b.test.cpp
   - Test/AtCoder/abc306_e.test.cpp
 documentation_of: Src/Algebra/Action/SetOperator.hpp
 layout: document
