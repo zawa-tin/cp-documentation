@@ -27,7 +27,7 @@ public:
     }
 
     inline bool empty() const {
-        return m_dat.size() == 1;
+        return m_dat.size() <= 1;
     }
 
     inline const Comp& comp() const {
@@ -45,7 +45,10 @@ public:
     }
 
     BinaryHeap(Comp comp = {}) 
-        : m_comp{comp}, m_dat(1) {}
+        : m_comp{comp}, m_dat{} {
+            m_dat.reserve(2);
+            m_dat.resize(1);
+        }
 
     template <std::forward_iterator It>
     requires std::same_as<std::iter_value_t<It>, T>

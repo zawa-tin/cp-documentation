@@ -83,7 +83,7 @@ public:
 private:
 
     void normalize() {
-        while (m_rm.size() and m_que.size()) {
+        while (!m_rm.empty() and !m_que.empty()) {
             if (m_que.top() == m_rm.top())
                 m_que.pop(), m_rm.pop();
             else if (m_que.comp()(m_rm.top(), m_que.top()))

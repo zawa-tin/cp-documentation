@@ -3,7 +3,7 @@
 
 /*
  * AtCoder Beginner Contest 440 F - Egoism
- * https://atcoder.jp/contests/abc440/submissions/72451553
+ * https://atcoder.jp/contests/abc440/submissions/81774598
  */
 
 #include "../../Src/DataStructure/Heap/PartitionedProducts.hpp"
