@@ -9,6 +9,35 @@ documentation_of: //Src/DataStructure/Heap/PartitionedProducts.hpp
 
 内部で二つの削除可能Priority Queueを管理していて、昇順 $K$ 個を管理している方を`small`、他方を`big`と呼ぶことにする。
 
+### 使用例
+
+大きい方から $2$ 個の和と、残りの要素の和を求める。`insert` や `erase` で `big` の要素数が変わることがあるので、和を取得する前に `adjustBig(2)` を呼ぶ。
+
+```cpp
+#include "Src/DataStructure/Heap/PartitionedProducts.hpp"
+#include <iostream>
+
+struct Sum {
+    using Element = long long;
+    static Element identity() { return 0; }
+    static void add(Element& a, int x) { a += x; }
+    static void remove(Element& a, int x) { a -= x; }
+};
+
+int main() {
+    zawa::PartitionedProducts<Sum, int> que;
+    for (int x : {3, 1, 4, 1, 5})
+        que.insert(x);
+
+    que.adjustBig(2);
+    std::cout << que.bigProd() << ' ' << que.smallProd() << '\n'; // 9 5
+
+    que.erase(5);
+    que.adjustBig(2);
+    std::cout << que.bigProd() << ' ' << que.smallProd() << '\n'; // 7 2
+}
+```
+
 ### テンプレート引数
 
 ```cpp
@@ -22,7 +51,7 @@ class PartitionedProducts
 - `S::Element`に`T`の要素を追加する
 - `S::Element`に追加されていた`T`の要素を取り除く
 
-のみっつが定義されていれば良い。例えばかけざんならば、
+のみっつが定義されていれば良い。例えば正整数の積が `long long` に収まる場合は、
 
 ```
 struct OP {
@@ -35,7 +64,7 @@ struct OP {
     }
     static void remove(Element& a, int x) {
         assert(a % x == 0);
-        return a / x;
+        a /= x;
     }
 };
 ```
@@ -128,3 +157,8 @@ std::pair<std::vector<T>, std::vector<T>> container() const
 ```
 
 デバッグ目的。`first`にsmall, `second`にbigがある。
+
+## 更新履歴
+
+- 2026/01/14 実装、ドキュメント作成
+- 2026/12/31 Warning除去。使用例を追加、積を管理する例の `remove` を修正
